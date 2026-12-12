@@ -60,6 +60,25 @@
     { bank: "Harbor Bank", product: "Gold Rewards", number: "4012888888884444", holder: "ARJUN SHARMA", exp: "11/28", cvv: "502", logo: "visa.svg", alt: "Visa", c1: "#55717d", c2: "#2b3e46" },
     { bank: "Saffron Bank", product: "Everyday Debit", number: "6080224577127719", holder: "RAKESH SHARMA", exp: "05/27", cvv: "209", logo: "rupay.svg", alt: "RuPay", c1: "#5b3a2e", c2: "#2d1c16" },
   ];
+  const steps = [...document.querySelectorAll(".ladder li")];
+  if (steps.length) {
+    const now = new Date();
+    let cur = steps.findIndex(li => !li.dataset.ends || now < new Date(li.dataset.ends + "T00:00:00"));
+    if (cur < 0) cur = steps.length - 1;
+    steps.forEach((li, i) => {
+      li.classList.toggle("past", i < cur);
+      if (i === cur) li.setAttribute("aria-current", "step"); else li.removeAttribute("aria-current");
+    });
+    const amt = steps[cur].querySelector(".amt").firstChild.textContent.trim();
+    document.querySelectorAll("[data-now-price]").forEach(n => (n.textContent = amt));
+    const next = steps[cur + 1];
+    const note = document.querySelector("[data-now-note]");
+    if (note) note.textContent = next
+      ? `${steps[cur].querySelector("b").textContent} until ${steps[cur].querySelector(".when").textContent.replace(/^Now until |^1 to /, "")}.`
+      : "Regular price.";
+    if (cur > 0) steps[0].querySelector(".when").textContent = "Until 31 Jan 2027";
+  }
+
   const demo = document.querySelector("#demo");
   if (!demo) return;
   const f = k => demo.querySelectorAll(`[data-f="${k}"]`);

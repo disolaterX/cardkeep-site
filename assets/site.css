@@ -169,6 +169,21 @@ section{max-width:var(--max);margin:0 auto;padding:112px 32px}
 .plan-pro{border-color:rgba(242,163,58,.45);background:radial-gradient(100% 80% at 100% 0%,rgba(242,163,58,.16),transparent 60%),var(--surface);box-shadow:0 30px 70px -40px rgba(242,163,58,.5)}
 .plan-pro h3{color:var(--brand)}
 .fine{color:var(--muted);font-size:.85rem;margin-top:24px!important}
+.ladder-wrap{max-width:880px;margin:64px auto 0}
+.ladder-wrap h3{font-size:1.5rem}
+.ladder-wrap .sub{margin:12px auto 0;font-size:1rem}
+.ladder{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+.ladder::before{content:"";position:absolute;left:16.66%;right:16.66%;top:7px;height:2px;background:var(--line-2)}
+.ladder li{position:relative;display:grid;justify-items:center;gap:6px;padding-top:34px;color:var(--muted)}
+.ladder li::before{content:"";position:absolute;top:0;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--ground);border:2px solid var(--line-2)}
+.ladder .when{font-size:.85rem}
+.ladder b{color:var(--text);font-size:1.05rem}
+.ladder .amt{font-size:1.6rem;font-weight:800;letter-spacing:-.03em;color:var(--text)}
+.ladder .amt small{font-size:.9rem;font-weight:600;color:var(--muted);letter-spacing:0}
+.ladder li[aria-current="step"]::before{background:var(--brand);border-color:var(--brand);box-shadow:0 0 0 6px rgba(242,163,58,.18)}
+.ladder li[aria-current="step"] .amt,.ladder li[aria-current="step"] b{color:var(--brand)}
+.ladder li.past{opacity:.45}
+.ladder li.past .amt{text-decoration:line-through;text-decoration-thickness:2px}
 
 /* help */
 .help{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px 64px;align-items:start}
@@ -266,6 +281,10 @@ section{max-width:var(--max);margin:0 auto;padding:112px 32px}
   .scenes-head,.scenes .credit{padding:0 20px}
   .pgrid{grid-template-columns:1fr;gap:28px;margin-top:56px}
   .plans{grid-template-columns:1fr}
+  .ladder{grid-template-columns:1fr;gap:28px;justify-items:start;text-align:left}
+  .ladder::before{left:7px;right:auto;top:8px;bottom:70px;width:2px;height:auto}
+  .ladder li{justify-items:start;padding:0 0 0 36px;gap:2px}
+  .ladder li::before{left:0;margin-left:0}
   .plan{padding:32px 28px}
   .help{grid-template-columns:1fr;gap:32px}
   .help-head{position:static}

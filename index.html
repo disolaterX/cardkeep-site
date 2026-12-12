@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Card Keep: Credit Card Wallet for iPhone</title>
-<meta name="description" content="An offline, encrypted vault for your credit cards, debit cards and lounge passes on iPhone. No account, no cloud. Free for 3 cards, ₹99 once for unlimited.">
+<meta name="description" content="An offline, encrypted vault for your credit cards, debit cards and lounge passes on iPhone. No account, no cloud. Free for 3 cards, one payment for unlimited.">
 <meta name="theme-color" content="#141312">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://cardkeep.disolaterx.com/">
@@ -75,7 +75,7 @@
     <div><svg class="ic"><use href="#i-lock-key"/></svg><span>AES-256 encryption</span></div>
     <div><svg class="ic"><use href="#i-wifi-slash"/></svg><span>Works with no internet</span></div>
     <div><svg class="ic"><use href="#i-translate"/></svg><span>In 9 languages</span></div>
-    <div><svg class="ic"><use href="#i-check"/></svg><span>₹99 once, no subscription</span></div>
+    <div><svg class="ic"><use href="#i-check"/></svg><span>Pay once, no subscription</span></div>
   </section>
 
   <section class="demo reveal" id="demo">
@@ -194,7 +194,7 @@
   </section>
 
   <section class="pricing" id="pricing">
-    <h2 class="reveal">Free to start.<br>₹99 once for unlimited.</h2>
+    <h2 class="reveal">Free to start.<br>Pay once, keep it for life.</h2>
     <div class="plans">
       <div class="plan reveal">
         <h3>Free</h3>
@@ -207,14 +207,36 @@
       </div>
       <div class="plan plan-pro reveal">
         <h3>Unlock</h3>
-        <p class="price">₹99 <small>one time</small></p>
+        <p class="price"><span data-now-price>₹99</span> <small>one time</small></p>
         <ul>
           <li><svg class="ic"><use href="#i-check"/></svg>Unlimited cards</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Shared with your Family Sharing group</li>
           <li><svg class="ic"><use href="#i-check"/></svg>No subscription, ever</li>
         </ul>
-        <p class="fine">US $2.99 outside India. Prices set by the App Store.</p>
+        <p class="fine" data-now-note>Launch price until 31 January 2027.</p>
       </div>
+    </div>
+
+    <div class="ladder-wrap reveal">
+      <h3>The earlier you unlock, the less you pay.</h3>
+      <p class="sub">Buy at any step and it's yours for life. Prices in brackets are for the US App Store.</p>
+      <ol class="ladder">
+        <li data-ends="2027-02-01" aria-current="step">
+          <span class="when">Now until 31 Jan 2027</span>
+          <b>Launch price</b>
+          <span class="amt">₹99 <small>($2.99)</small></span>
+        </li>
+        <li data-ends="2027-03-01">
+          <span class="when">1 to 28 Feb 2027</span>
+          <b>Early price</b>
+          <span class="amt">₹199 <small>($4.99)</small></span>
+        </li>
+        <li>
+          <span class="when">From 1 Mar 2027</span>
+          <b>Regular price</b>
+          <span class="amt">₹299 <small>($6.99)</small></span>
+        </li>
+      </ol>
     </div>
   </section>
 
