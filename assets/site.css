@@ -121,7 +121,7 @@ section{max-width:var(--max);margin:0 auto;padding:112px 32px}
 .shot{margin-top:auto;padding-top:32px;display:flex;justify-content:center}
 .shot img{width:62%;max-width:300px;border-radius:30px 30px 0 0;border:7px solid #0c0b0a;border-bottom:0;box-shadow:0 -10px 40px -10px rgba(0,0,0,.6);height:300px;object-fit:cover;object-position:top;transition:transform .8s var(--ease)}
 .tile:hover .shot img{transform:translateY(-8px)}
-.t-scan{grid-column:1/3;flex-direction:row;background:linear-gradient(100deg,var(--surface) 40%,rgba(31,30,28,.4)),url("../scenes/scene-03.webp") right center/cover}
+.t-scan{grid-column:1/3;flex-direction:row;background:linear-gradient(100deg,var(--surface) 40%,rgba(31,30,28,.4)),url("scenes/scene-03.webp") right center/cover}
 .t-scan .tile-copy{padding:44px;align-self:center;flex:1}
 .t-scan .tile-copy h3{font-size:1.75rem}
 .t-scan .shot{padding:44px 44px 0 0;flex:0 0 42%;align-items:flex-end}
