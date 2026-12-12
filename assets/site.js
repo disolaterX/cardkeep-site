@@ -13,6 +13,20 @@
     document.querySelectorAll("[data-store-label]").forEach(s => (s.textContent = "Download"));
   }
 
+  const root = document.documentElement;
+  const themeBtns = document.querySelectorAll("[data-theme-set]");
+  const showTheme = () => {
+    const cur = root.dataset.theme || "system";
+    themeBtns.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.themeSet === cur)));
+  };
+  themeBtns.forEach(b => b.addEventListener("click", () => {
+    const t = b.dataset.themeSet;
+    if (t === "system") { delete root.dataset.theme; try { localStorage.removeItem("theme"); } catch {} }
+    else { root.dataset.theme = t; try { localStorage.setItem("theme", t); } catch {} }
+    showTheme();
+  }));
+  showTheme();
+
   const nav = document.querySelector(".nav");
   const sentinel = document.createElement("div");
   sentinel.style.cssText = "position:absolute;top:0;height:8px;width:1px";
