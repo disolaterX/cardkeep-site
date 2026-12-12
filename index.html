@@ -1,11 +1,259 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Card Keep – Help &amp; Support</title><link rel="stylesheet" href="style.css"></head><body>
-<h1>Card Keep</h1><p class="muted">An offline, encrypted vault for your credit and debit cards on iPhone.</p>
-<h2>Get help</h2><p>Questions, problems or ideas? <a href="https://github.com/disolaterX/cardkeep-site/issues/new">Open a support request</a>. We usually reply within two working days.</p>
-<h2>Common questions</h2>
-<p><b>Where are my cards stored?</b><br>Only on your iPhone, encrypted with your master password. Card Keep has no servers and no account.</p>
-<p><b>I forgot my master password.</b><br>Nobody, including us, can recover it, because only you hold it. Keep an exported backup and remember the password you used for it.</p>
-<p><b>How do I move to a new iPhone?</b><br>Settings → Backup → Export Encrypted Backup, move the file to the new iPhone, then Import a Backup there.</p>
-<p><b>I paid to unlock. How do I get it on a new iPhone?</b><br>Settings → Restore Purchase, signed in with the same Apple Account. Family Sharing members get the unlock too.</p>
-<p><b>Refunds</b><br>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-<p class="muted"><a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a></p>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Card Keep: Credit Card Wallet for iPhone</title>
+<meta name="description" content="An offline, encrypted vault for your credit cards, debit cards and lounge passes on iPhone. No account, no cloud. Free for 3 cards, ₹99 once for unlimited.">
+<meta name="theme-color" content="#141312">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://cardkeep.disolaterx.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Card Keep: your cards, locked on your iPhone">
+<meta property="og:description" content="Credit cards, debit cards and lounge passes in one encrypted vault. No account, no cloud, works offline.">
+<meta property="og:image" content="https://cardkeep.disolaterx.com/og.png">
+<meta property="og:url" content="https://cardkeep.disolaterx.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/1-cards.webp" as="image">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Card Keep: Credit Card Wallet","operatingSystem":"iOS","applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-scan" viewBox="0 0 256 256"><path d="M224,40V80a8,8,0,0,1-16,0V48H176a8,8,0,0,1,0-16h40A8,8,0,0,1,224,40ZM80,208H48V176a8,8,0,0,0-16,0v40a8,8,0,0,0,8,8H80a8,8,0,0,0,0-16Zm136-40a8,8,0,0,0-8,8v32H176a8,8,0,0,0,0,16h40a8,8,0,0,0,8-8V176A8,8,0,0,0,216,168ZM40,88a8,8,0,0,0,8-8V48H80a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8V80A8,8,0,0,0,40,88ZM80,72h96a8,8,0,0,1,8,8v96a8,8,0,0,1-8,8H80a8,8,0,0,1-8-8V80A8,8,0,0,1,80,72Zm8,96h80V88H88Z"/></symbol><symbol id="i-copy" viewBox="0 0 256 256"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></symbol><symbol id="i-users-three" viewBox="0 0 256 256"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol><symbol id="i-airplane-tilt" viewBox="0 0 256 256"><path d="M185.33,114.21l29.14-27.42.17-.17a32,32,0,0,0-45.26-45.26c0,.06-.11.11-.17.17L141.79,70.67l-83-30.2a8,8,0,0,0-8.39,1.86l-24,24a8,8,0,0,0,1.22,12.31l63.89,42.59L76.69,136H56a8,8,0,0,0-5.65,2.34l-24,24A8,8,0,0,0,29,175.42l36.82,14.73,14.7,36.75.06.16a8,8,0,0,0,13.18,2.47l23.87-23.88A8,8,0,0,0,120,200V179.31l14.76-14.76,42.59,63.89a8,8,0,0,0,12.31,1.22l24-24a8,8,0,0,0,1.86-8.39Zm-.07,97.23-42.59-63.88A8,8,0,0,0,136.8,144c-.27,0-.53,0-.79,0a8,8,0,0,0-5.66,2.35l-24,24A8,8,0,0,0,104,176v20.69L90.93,209.76,79.43,181A8,8,0,0,0,75,176.57l-28.74-11.5L59.32,152H80a8,8,0,0,0,5.66-2.34l24-24a8,8,0,0,0-1.22-12.32L44.56,70.74l13.5-13.49,83.22,30.26a8,8,0,0,0,8.56-2L180.78,52.6A16,16,0,0,1,203.4,75.23l-32.87,30.93a8,8,0,0,0-2,8.56l30.26,83.22Z"/></symbol><symbol id="i-scan-smiley" viewBox="0 0 256 256"><path d="M224,40V76a8,8,0,0,1-16,0V48H180a8,8,0,0,1,0-16h36A8,8,0,0,1,224,40Zm-8,132a8,8,0,0,0-8,8v28H180a8,8,0,0,0,0,16h36a8,8,0,0,0,8-8V180A8,8,0,0,0,216,172ZM76,208H48V180a8,8,0,0,0-16,0v36a8,8,0,0,0,8,8H76a8,8,0,0,0,0-16ZM40,84a8,8,0,0,0,8-8V48H76a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8V76A8,8,0,0,0,40,84Zm88,116a72,72,0,1,1,72-72A72.08,72.08,0,0,1,128,200Zm56-72a56,56,0,1,0-56,56A56.06,56.06,0,0,0,184,128Zm-68-12a12,12,0,1,0-12,12A12,12,0,0,0,116,116Zm36-12a12,12,0,1,0,12,12A12,12,0,0,0,152,104Zm-5.29,42c-3.81,3.37-12,6-18.71,6s-14.9-2.63-18.71-6a8,8,0,1,0-10.58,12c7.83,6.91,20.35,10,29.29,10s21.46-3.09,29.29-10a8,8,0,1,0-10.58-12Z"/></symbol><symbol id="i-eye-slash" viewBox="0 0 256 256"><path d="M53.92,34.62A8,8,0,1,0,42.08,45.38L61.32,66.55C25,88.84,9.38,123.2,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208a127.11,127.11,0,0,0,52.07-10.83l22,24.21a8,8,0,1,0,11.84-10.76Zm47.33,75.84,41.67,45.85a32,32,0,0,1-41.67-45.85ZM128,192c-30.78,0-57.67-11.19-79.93-33.25A133.16,133.16,0,0,1,25,128c4.69-8.79,19.66-33.39,47.35-49.38l18,19.75a48,48,0,0,0,63.66,70l14.73,16.2A112,112,0,0,1,128,192Zm6-95.43a8,8,0,0,1,3-15.72,48.16,48.16,0,0,1,38.77,42.64,8,8,0,0,1-7.22,8.71,6.39,6.39,0,0,1-.75,0,8,8,0,0,1-8-7.26A32.09,32.09,0,0,0,134,96.57Zm113.28,34.69c-.42.94-10.55,23.37-33.36,43.8a8,8,0,1,1-10.67-11.92A132.77,132.77,0,0,0,231.05,128a133.15,133.15,0,0,0-23.12-30.77C185.67,75.19,158.78,64,128,64a118.37,118.37,0,0,0-19.36,1.57A8,8,0,1,1,106,49.79,134,134,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41A8,8,0,0,1,247.31,131.26Z"/></symbol><symbol id="i-file-lock" viewBox="0 0 256 256"><path d="M120,176h-8v-4a28,28,0,0,0-56,0v4H48a8,8,0,0,0-8,8v40a8,8,0,0,0,8,8h72a8,8,0,0,0,8-8V184A8,8,0,0,0,120,176Zm-48-4a12,12,0,0,1,24,0v4H72Zm40,44H56V192h56ZM213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v88a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216H160a8,8,0,0,0,0,16h40a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160Z"/></symbol><symbol id="i-wifi-slash" viewBox="0 0 256 256"><path d="M213.92,210.62a8,8,0,1,1-11.84,10.76l-52-57.15a60,60,0,0,0-57.41,7.24,8,8,0,1,1-9.42-12.93A75.43,75.43,0,0,1,128,144c1.28,0,2.55,0,3.82.1L104.9,114.49A108,108,0,0,0,61,135.31,8,8,0,0,1,49.73,134,8,8,0,0,1,51,122.77a124.27,124.27,0,0,1,41.71-21.66L69.37,75.4a155.43,155.43,0,0,0-40.29,24A8,8,0,0,1,18.92,87,171.87,171.87,0,0,1,58,62.86L42.08,45.38A8,8,0,1,1,53.92,34.62ZM128,192a12,12,0,1,0,12,12A12,12,0,0,0,128,192ZM237.08,87A172.3,172.3,0,0,0,106,49.4a8,8,0,1,0,2,15.87A158.33,158.33,0,0,1,128,64a156.25,156.25,0,0,1,98.92,35.37A8,8,0,0,0,237.08,87ZM195,135.31a8,8,0,0,0,11.24-1.3,8,8,0,0,0-1.3-11.24,124.25,124.25,0,0,0-51.73-24.2A8,8,0,1,0,150,114.24,108.12,108.12,0,0,1,195,135.31Z"/></symbol><symbol id="i-apple-logo" viewBox="0 0 256 256"><path d="M223.3,169.59a8.07,8.07,0,0,0-2.8-3.4C203.53,154.53,200,134.64,200,120c0-17.67,13.47-33.06,21.5-40.67a8,8,0,0,0,0-11.62C208.82,55.74,187.82,48,168,48a72.2,72.2,0,0,0-40,12.13,71.56,71.56,0,0,0-90.71,9.09A74.63,74.63,0,0,0,16,123.4a127.06,127.06,0,0,0,40.14,89.73A39.8,39.8,0,0,0,83.59,224h87.68a39.84,39.84,0,0,0,29.12-12.57,125,125,0,0,0,17.82-24.6C225.23,174,224.33,172,223.3,169.59Zm-34.63,30.94a23.76,23.76,0,0,1-17.4,7.47H83.59a23.82,23.82,0,0,1-16.44-6.51A111.14,111.14,0,0,1,32,123,58.5,58.5,0,0,1,48.65,80.47,54.81,54.81,0,0,1,88,64h.78A55.45,55.45,0,0,1,123,76.28a8,8,0,0,0,10,0A55.44,55.44,0,0,1,168,64a70.64,70.64,0,0,1,36,10.35c-13,14.52-20,30.47-20,45.65,0,23.77,7.64,42.73,22.18,55.3A105.82,105.82,0,0,1,188.67,200.53ZM128.23,30A40,40,0,0,1,167,0h1a8,8,0,0,1,0,16h-1a24,24,0,0,0-23.24,18,8,8,0,1,1-15.5-4Z"/></symbol><symbol id="i-arrow-up-right" viewBox="0 0 256 256"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol><symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol><symbol id="i-translate" viewBox="0 0 256 256"><path d="M247.15,212.42l-56-112a8,8,0,0,0-14.31,0l-21.71,43.43A88,88,0,0,1,108,126.93,103.65,103.65,0,0,0,135.69,64H160a8,8,0,0,0,0-16H104V32a8,8,0,0,0-16,0V48H32a8,8,0,0,0,0,16h87.63A87.76,87.76,0,0,1,96,116.35a87.74,87.74,0,0,1-19-31,8,8,0,1,0-15.08,5.34A103.63,103.63,0,0,0,84,127a87.55,87.55,0,0,1-52,17,8,8,0,0,0,0,16,103.46,103.46,0,0,0,64-22.08,104.18,104.18,0,0,0,51.44,21.31l-26.6,53.19a8,8,0,0,0,14.31,7.16L148.94,192h70.11l13.79,27.58A8,8,0,0,0,240,224a8,8,0,0,0,7.15-11.58ZM156.94,176,184,121.89,211.05,176Z"/></symbol><symbol id="i-lock-key" viewBox="0 0 256 256"><path d="M128,112a28,28,0,0,0-8,54.83V184a8,8,0,0,0,16,0V166.83A28,28,0,0,0,128,112Zm0,40a12,12,0,1,1,12-12A12,12,0,0,1,128,152Zm80-72H176V56a48,48,0,0,0-96,0V80H48A16,16,0,0,0,32,96V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V96A16,16,0,0,0,208,80ZM96,56a32,32,0,0,1,64,0V80H96ZM208,208H48V96H208V208Z"/></symbol><symbol id="i-cloud-slash" viewBox="0 0 256 256"><path d="M53.92,34.62A8,8,0,1,0,42.08,45.38L81.32,88.55l-.06.12A65,65,0,0,0,72,88a64,64,0,0,0,0,128h88a87.34,87.34,0,0,0,31.8-5.93l10.28,11.31a8,8,0,1,0,11.84-10.76ZM160,200H72a48,48,0,0,1,0-96c1.1,0,2.2,0,3.3.12A88.4,88.4,0,0,0,72,128a8,8,0,0,0,16,0,72.25,72.25,0,0,1,5.06-26.54l87,95.7A71.66,71.66,0,0,1,160,200Zm88-72a87.89,87.89,0,0,1-22.35,58.61A8,8,0,0,1,213.71,176,72,72,0,0,0,117.37,70a8,8,0,0,1-9.48-12.89A88,88,0,0,1,248,128Z"/></symbol><symbol id="i-hand-tap" viewBox="0 0 256 256"><path d="M56,76a60,60,0,0,1,120,0,8,8,0,0,1-16,0,44,44,0,0,0-88,0,8,8,0,1,1-16,0Zm140,44a27.9,27.9,0,0,0-13.36,3.39A28,28,0,0,0,144,106.7V76a28,28,0,0,0-56,0v80l-3.82-6.13a28,28,0,0,0-48.41,28.17l29.32,50A8,8,0,1,0,78.89,220L49.6,170a12,12,0,1,1,20.78-12l.14.23,18.68,30A8,8,0,0,0,104,184V76a12,12,0,0,1,24,0v68a8,8,0,1,0,16,0V132a12,12,0,0,1,24,0v20a8,8,0,0,0,16,0v-4a12,12,0,0,1,24,0v36c0,21.61-7.1,36.3-7.16,36.42a8,8,0,0,0,3.58,10.73A7.9,7.9,0,0,0,208,232a8,8,0,0,0,7.16-4.42c.37-.73,8.85-18,8.85-43.58V148A28,28,0,0,0,196,120Z"/></symbol></svg>
+
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Card Keep home">
+      <img src="assets/img/icon-256.png" width="32" height="32" alt="">
+      <span>Card Keep</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#help">Help</a>
+    </nav>
+    <a class="store store-sm" data-store aria-disabled="true" role="link">
+      <svg class="ic"><use href="#i-apple-logo"/></svg><span data-store-label>Coming soon</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1 class="rise" style="--d:0">Every card you carry.<br><span class="accent">Locked on your iPhone.</span></h1>
+      <p class="lede rise" style="--d:1">Credit cards, debit cards and lounge passes in one encrypted vault. No account, no cloud, works offline.</p>
+      <div class="ctas rise" style="--d:2">
+        <a class="store" data-store aria-disabled="true" role="link">
+          <svg class="ic"><use href="#i-apple-logo"/></svg>
+          <span><small data-store-kicker>Coming soon to the</small>App Store</span>
+        </a>
+        <a class="ghost" href="#demo">Try the demo</a>
+      </div>
+    </div>
+
+    <div class="hero-stage" data-tilt>
+      <img class="hero-scene" src="assets/scenes/hero-08.webp" width="1500" height="844" alt="">
+      <figure class="phone phone-back">
+        <img src="assets/img/5-lock.webp" width="720" height="1565" alt="Card Keep lock screen with a mountain scene">
+      </figure>
+      <figure class="phone phone-front">
+        <img src="assets/img/1-cards.webp" width="720" height="1565" alt="Card Keep showing six cards stacked by bank, filtered by family member">
+      </figure>
+      <div class="float-toast" aria-hidden="true">
+        <svg class="ic"><use href="#i-check"/></svg>Card number copied
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="At a glance">
+    <div><svg class="ic"><use href="#i-lock-key"/></svg><span>AES-256 encryption</span></div>
+    <div><svg class="ic"><use href="#i-wifi-slash"/></svg><span>Works with no internet</span></div>
+    <div><svg class="ic"><use href="#i-translate"/></svg><span>In 9 languages</span></div>
+    <div><svg class="ic"><use href="#i-check"/></svg><span>₹99 once, no subscription</span></div>
+  </section>
+
+  <section class="demo reveal" id="demo">
+    <div class="demo-head">
+      <p class="eyebrow">Try it here</p>
+      <h2>Copy any detail in one tap.</h2>
+      <p class="sub">Pick a person, then tap a row. In the app, copies clear from the clipboard after 45 seconds.</p>
+    </div>
+
+    <div class="demo-body">
+      <div class="demo-card-col">
+        <div class="chips" role="tablist" aria-label="Whose card">
+          <button role="tab" aria-selected="true" data-who="0">Me</button>
+          <button role="tab" aria-selected="false" data-who="1">Spouse</button>
+          <button role="tab" aria-selected="false" data-who="2">Father</button>
+        </div>
+        <div class="ccard" data-ccard>
+          <div class="ccard-top"><div><b data-f="bank">Lotus Bank</b><span data-f="product">Voyager Signature</span></div><span class="ccard-last">•• <span data-f="last">1111</span></span></div>
+          <div class="ccard-num" data-f="masked">•••• •••• •••• 1111</div>
+          <div class="ccard-foot"><span data-f="holder">PRIYA SHARMA</span><span data-f="exp">08/29</span><img data-f="logo" src="assets/img/visa.svg" alt="Visa"></div>
+        </div>
+        <p class="note">Sample cards. This demo runs in your browser and saves nothing.</p>
+      </div>
+
+      <ul class="rows" aria-label="Card details">
+        <li><button data-copy="number"><span><small>Card number</small><b class="mono" data-f="masked2">•••• •••• •••• 1111</b></span><svg class="ic"><use href="#i-copy"/></svg></button></li>
+        <li><button data-copy="exp"><span><small>Expiry</small><b class="mono" data-f="exp2">08/29</b></span><svg class="ic"><use href="#i-copy"/></svg></button></li>
+        <li><button data-copy="cvv" data-faceid><span><small>CVV</small><b class="mono cvv" data-f="cvv"><svg class="ic"><use href="#i-scan-smiley"/></svg>Face ID to view</b></span><svg class="ic"><use href="#i-copy"/></svg></button></li>
+        <li><button data-copy="holder"><span><small>Name on card</small><b data-f="holder2">PRIYA SHARMA</b></span><svg class="ic"><use href="#i-copy"/></svg></button></li>
+      </ul>
+    </div>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+  </section>
+
+  <section class="bento" id="features">
+    <h2 class="reveal">Made for every card in the family.</h2>
+    <div class="grid">
+      <article class="tile t-scan reveal">
+        <div class="tile-copy">
+          <svg class="ic ic-lg"><use href="#i-scan"/></svg>
+          <h3>Scan a card, skip the typing.</h3>
+          <p>Point the camera at a card. Number, expiry, CVV and card name fill in on one screen.</p>
+        </div>
+        <div class="shot"><img loading="lazy" src="assets/img/2-detail.webp" width="720" height="1565" alt="Card detail screen with copy buttons for number, expiry, CVV and name"></div>
+      </article>
+      <article class="tile t-family reveal">
+        <div class="tile-copy">
+          <svg class="ic ic-lg"><use href="#i-users-three"/></svg>
+          <h3>Know whose card is whose.</h3>
+          <p>Tag cards to you, your spouse or your parents. Filter the whole vault in one tap.</p>
+        </div>
+        <div class="shot"><img loading="lazy" src="assets/img/3-family.webp" width="720" height="1565" alt="Family map linking each person to their cards"></div>
+      </article>
+      <article class="tile t-pass reveal">
+        <div class="tile-copy">
+          <svg class="ic ic-lg"><use href="#i-airplane-tilt"/></svg>
+          <h3>Lounge passes, found fast.</h3>
+          <p>Each Priority Pass sits next to the card it came with, with its expiry date.</p>
+        </div>
+        <div class="shot"><img loading="lazy" src="assets/img/4-passes.webp" width="720" height="1565" alt="Lounge passes grouped under the card they came with"></div>
+      </article>
+      <article class="tile t-lock reveal">
+        <div class="tile-copy">
+          <svg class="ic ic-lg"><use href="#i-scan-smiley"/></svg>
+          <h3>Face ID, every time.</h3>
+          <p>Unlock with a glance. The vault locks again when you step away.</p>
+        </div>
+        <div class="shot"><img loading="lazy" src="assets/img/5-lock.webp" width="720" height="1565" alt="Locked vault asking for Face ID or master password"></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="scenes" id="scenes">
+    <div class="scenes-head reveal">
+      <h2>Scenes from 11 countries.</h2>
+      <p class="sub">Set a backdrop for the lock screen and every tab. Twenty from India, plus Japan, France, the UK and more.</p>
+    </div>
+    <div class="marquee" aria-label="Background scenes">
+      <ul class="track">
+        <li><img loading="lazy" src="assets/scenes/scene-01.webp" width="640" height="360" alt=""><span>Himalayan Monastery</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-jp-01.webp" width="640" height="360" alt=""><span>Mount Fuji</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-07.webp" width="640" height="360" alt=""><span>Kathakali</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-02.webp" width="640" height="360" alt=""><span>Kolkata Tram</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-fr-02.webp" width="640" height="360" alt=""><span>Seine at Dusk</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-09.webp" width="640" height="360" alt=""><span>Kerala Backwaters</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-15.webp" width="640" height="360" alt=""><span>Tiger</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-sg-01.webp" width="640" height="360" alt=""><span>Marina Bay Sands</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-05.webp" width="640" height="360" alt=""><span>Living Root Bridge</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-11.webp" width="640" height="360" alt=""><span>Red Fort</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-ch-01.webp" width="640" height="360" alt=""><span>Matterhorn</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-13.webp" width="640" height="360" alt=""><span>Temple Gopuram</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-uk-03.webp" width="640" height="360" alt=""><span>Tower Bridge</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-20.webp" width="640" height="360" alt=""><span>Peacock</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-us-01.webp" width="640" height="360" alt=""><span>Golden Gate</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-06.webp" width="640" height="360" alt=""><span>Rajasthan Palace</span></li>
+        <li><img loading="lazy" src="assets/scenes/world-ae-01.webp" width="640" height="360" alt=""><span>Burj Khalifa</span></li>
+        <li><img loading="lazy" src="assets/scenes/scene-10.webp" width="640" height="360" alt=""><span>Desert Camel</span></li>
+      </ul>
+    </div>
+    <p class="credit reveal">Scenes from India are halftone art by Dev Sethi (<a href="https://x.com/imsethidev">@imsethidev</a>), used with permission. <a href="#credits">Other scene credits</a></p>
+  </section>
+
+  <section class="privacy" id="privacy">
+    <div class="manifesto reveal">
+      <svg class="ic ic-xl"><use href="#i-lock-key"/></svg>
+      <h2>We can't see your cards.<br><span class="accent">Nobody can.</span></h2>
+      <p class="sub">Card Keep has no servers, no account and no analytics. Your vault opens only with a password you choose.</p>
+    </div>
+    <div class="pgrid">
+      <div class="reveal"><svg class="ic"><use href="#i-wifi-slash"/></svg><h3>No network at all</h3><p>The app makes no internet connections of its own. Your cards never leave the phone.</p></div>
+      <div class="reveal"><svg class="ic"><use href="#i-lock-key"/></svg><h3>AES-256 encryption</h3><p>The vault is sealed with AES-256-GCM, with a key made from your master password.</p></div>
+      <div class="reveal"><svg class="ic"><use href="#i-eye-slash"/></svg><h3>Hidden from screenshots</h3><p>Card numbers blank out in screenshots and screen recordings. The app switcher shows a cover.</p></div>
+      <div class="reveal"><svg class="ic"><use href="#i-file-lock"/></svg><h3>Encrypted backup file</h3><p>Export one encrypted file to move to a new iPhone, then open it with your password.</p></div>
+    </div>
+    <p class="center reveal"><a class="link" href="privacy.html">Read the privacy policy <svg class="ic"><use href="#i-arrow-up-right"/></svg></a></p>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <h2 class="reveal">Free to start.<br>₹99 once for unlimited.</h2>
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>Free</h3>
+        <p class="price">₹0</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>Up to 3 cards</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Scan, family and lounge passes</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Face ID and encrypted backup</li>
+        </ul>
+      </div>
+      <div class="plan plan-pro reveal">
+        <h3>Unlock</h3>
+        <p class="price">₹99 <small>one time</small></p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>Unlimited cards</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Shared with your Family Sharing group</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>No subscription, ever</li>
+        </ul>
+        <p class="fine">US $2.99 outside India. Prices set by the App Store.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="help" id="help">
+    <div class="help-head reveal">
+      <p class="eyebrow">Help and support</p>
+      <h2>Questions, answered.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Where are my cards stored?<svg class="ic"><use href="#i-caret-down"/></svg></summary><p>Only on your iPhone, encrypted with your master password. Card Keep has no servers and no account.</p></details>
+      <details class="reveal"><summary>I forgot my master password.<svg class="ic"><use href="#i-caret-down"/></svg></summary><p>Nobody, including us, can recover it, because only you hold it. Keep an exported backup and remember the password you used for it.</p></details>
+      <details class="reveal"><summary>How do I move to a new iPhone?<svg class="ic"><use href="#i-caret-down"/></svg></summary><p>Settings, then Backup, then Export Encrypted Backup. Move the file to the new iPhone, then choose Import a Backup there.</p></details>
+      <details class="reveal"><summary>I paid to unlock. How do I get it on a new iPhone?<svg class="ic"><use href="#i-caret-down"/></svg></summary><p>Settings, then Restore Purchase, signed in with the same Apple Account. Family Sharing members get the unlock too.</p></details>
+      <details class="reveal"><summary>How do refunds work?<svg class="ic"><use href="#i-caret-down"/></svg></summary><p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+    </div>
+    <div class="contact reveal">
+      <p>Questions, problems or ideas? We usually reply within two working days.</p>
+      <a class="ghost" href="https://github.com/disolaterX/cardkeep-site/issues/new">Open a support request</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="brand" href="#top"><img src="assets/img/icon-256.png" width="28" height="28" alt=""><span>Card Keep</span></a>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      <a href="#help">Support</a>
+    </nav>
+  </div>
+  <details class="credits" id="credits">
+    <summary>Scene credits</summary>
+    <p>Scenes from India: halftone art by Dev Sethi (@imsethidev), used with permission.</p>
+    <p>Other scenes restyled as halftone art from photos on Wikimedia Commons by Scott Cresswell, John Cunniff, Bex Walton, Wilson Hui, TerryDOtt, Jason Tong, Simon_sees, Danijel-James Wynyard, imran shahabuddin, -JvL-, Raita Futo, Ville Miettinen, Joe deSousa, Erwin Soo, sebaso and Guilhem Vellut (CC BY 2.0), Pavel Špindler (CC BY 3.0), Supanut Arunoprayote, Jakub Hałun and Daniel Reust (CC BY 4.0), and others (CC0).</p>
+  </details>
+  <p class="copy">© 2026 Card Keep. Apple, the Apple logo, iPhone and Face ID are trademarks of Apple Inc.</p>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
