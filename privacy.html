@@ -1,13 +1,86 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Card Keep – Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body>
-<h1>Privacy Policy</h1><p class="muted">Card Keep · Effective 12 December 2026</p>
-<h2>The short version</h2><p>Card Keep does not collect any data. Your cards stay on your iPhone, encrypted. We cannot see them.</p>
-<h2>What stays on your iPhone</h2><p>Card details, lounge passes, family names and settings are stored only on your device, encrypted with your master password. Automatic backups are kept on the device too and are excluded from iCloud backup. Exports happen only when you choose them, and the file is encrypted.</p>
-<h2>Camera</h2><p>If you scan a card, the camera image is read on your iPhone to fill in the details. Images are not saved and never leave the device.</p>
-<h2>Face ID</h2><p>Face ID is handled by iOS. Card Keep never receives your face data; iOS only tells the app whether the match succeeded.</p>
-<h2>No network, no tracking</h2><p>Card Keep makes no network connections of its own. It has no analytics, no advertising, no tracking and no third-party code.</p>
-<h2>Purchases</h2><p>The optional one-time unlock is processed by Apple through the App Store. Apple handles payment details under its own privacy policy; we receive only standard, anonymous sales reports from Apple.</p>
-<h2>Children</h2><p>Card Keep is not directed at children and collects no data from anyone.</p>
-<h2>Changes</h2><p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
-<h2>Contact</h2><p><a href="https://github.com/disolaterX/cardkeep-site/issues/new">Open a support request</a>.</p>
-<p class="muted"><a href="index.html">Help &amp; Support</a></p>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Card Keep – Privacy Policy</title>
+<meta name="description" content="What Card Keep stores on your iPhone or Android phone, how it is protected, and what never leaves the phone.">
+<link rel="canonical" href="https://cardkeep.disolaterx.com/privacy.html">
+<link rel="icon" href="favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Card Keep – Privacy Policy">
+<meta property="og:description" content="What Card Keep stores on your iPhone or Android phone, how it is protected, and what never leaves the phone.">
+<meta property="og:url" content="https://cardkeep.disolaterx.com/privacy.html">
+<meta property="og:image" content="https://cardkeep.disolaterx.com/og.png">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="apple-touch-icon.png" alt="" width="32" height="32">Card Keep</a><nav aria-label="Pages"><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="muted">Card Keep for iPhone and Android · Effective 26 December 2026</p>
+<h2>The short version</h2>
+<p>Card Keep does not collect any data. Your cards stay on your phone, encrypted. We cannot see them.</p>
+
+<h2>What stays on your phone</h2>
+<p>Card details, lounge passes and family names are kept in one vault file on your phone. It is encrypted with AES-256-GCM, using a key made from your master password. We don't have your master password and can't reset it.</p>
+<p>Settings such as the theme and auto-lock time, and on Android whether you bought the unlock, are stored on the phone without this encryption. They hold no card details.</p>
+
+<h2>Backups</h2>
+<ul>
+<li><b>Automatic backups</b> are encrypted and stay on the phone. The last 20 are kept.</li>
+<li><b>Phone backups</b> leave your vault out. On iPhone that means iCloud and computer backups. On Android it means Google backup and phone-to-phone transfer.</li>
+<li><b>Exports</b> happen only when you choose them. The file is encrypted and goes where you save it. If you pick a cloud drive, that service holds the encrypted file.</li>
+<li><b>Imports</b> are read on your phone.</li>
+</ul>
+<p>Deleting the app deletes the vault and its automatic backups. Files you exported stay where you saved them. On iPhone, turn off Face ID or Touch ID unlock before you delete the app; otherwise iOS may keep the stored master password in this iPhone's Keychain.</p>
+
+<h2>Face ID, Touch ID, fingerprint and face unlock</h2>
+<p>This is optional and off until you turn it on. Your phone does the matching, and Card Keep never receives your face or fingerprint data.</p>
+<ul>
+<li><b>iPhone:</b> your master password is kept in this iPhone's Keychain and released only on a match. It is not copied to your other devices.</li>
+<li><b>Android:</b> a key to your vault, not your master password, is sealed with Android Keystore and opened only on a match.</li>
+</ul>
+<p>If a new face or fingerprint is added to the phone, this unlock stops working until you type your master password and turn it on again.</p>
+
+<h2>Copying and sharing</h2>
+<p>A detail you copy from a card's page is cleared from the clipboard after 45 seconds. Until then, other apps may be able to read it.</p>
+<ul>
+<li><b>iPhone:</b> these copies are not passed to your other Apple devices.</li>
+<li><b>Android:</b> copies are marked as sensitive. The clipboard is also cleared 45 seconds after you share card details, whatever is on it. If your phone shares its clipboard with other devices, Card Keep can't stop that.</li>
+</ul>
+<p>If you share card details, they go as plain text to the app you choose, and that app's rules apply.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><b>Camera</b>, only if you scan a card or pass. The picture is read on your phone, by Apple's text reading on iPhone and by Google's text recognition built into the app on Android. Pictures are not saved and never leave the phone.</li>
+<li><b>Face ID, Touch ID, fingerprint or face unlock</b>, only if you use it.</li>
+<li><b>Android only:</b> Google Play billing, for the unlock, and hiding other apps' floating windows over Card Keep.</li>
+</ul>
+
+<h2>No tracking</h2>
+<p>Card Keep has no account, analytics, advertising or tracking, and it never sends your cards anywhere. On Android it has no internet permission, so Android does not let it connect. On iPhone it makes no connections of its own; the App Store handles purchases.</p>
+<p>The iPhone app has no third-party code. The Android app includes Google's libraries for text recognition and Google Play purchases.</p>
+
+<h2>Purchases</h2>
+<p>The optional one-time unlock is sold by the App Store or Google Play. Apple or Google handles your payment under its own privacy policy (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>). The app learns only whether the unlock was bought or is waiting for approval.</p>
+<p>Apple gives us sales reports, and Google shows us order records such as the order number, item and price. Neither includes anything from your vault.</p>
+<p>If you chose in your phone's settings to share crash or usage data, Apple or Google may show us reports from it.</p>
+
+<h2>This website and email</h2>
+<p>This website has no analytics, advertising or cookies of ours. If you pick a light or dark theme on the home page, your browser remembers it. GitHub hosts the site and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitors' IP addresses</a> for security.</p>
+<p>If you email us, we receive your address and message and use them to reply. Please never send card details.</p>
+
+<h2>Children</h2>
+<p>Card Keep is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:integrations@squarekey.org">integrations@squarekey.org</a>.</p>
+</main>
+<footer class="muted">© 2026 Card Keep</footer>
+</body>
+</html>
