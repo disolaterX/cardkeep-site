@@ -74,7 +74,6 @@ section{max-width:var(--max);margin:0 auto;padding:112px 32px}
 .store small{font-size:.72rem;font-weight:600;opacity:.8}
 .store[href]:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgb(var(--brand-rgb) / .7),inset 0 1px 0 rgba(255,255,255,.35)}
 .store[href]:active{transform:scale(.98)}
-.store[aria-disabled="true"]{cursor:default}
 .store-sm{padding:8px 16px 8px 13px;gap:7px;font-size:.9rem;box-shadow:none}
 .store-sm .ic{width:17px;height:17px}
 .nav .store-sm{margin-left:4px}
