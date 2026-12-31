@@ -1,17 +1,5 @@
 (() => {
-  const STORE_LIVE = false;
-  const STORE_URL = "https://apps.apple.com/app/id6846339843";
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  if (STORE_LIVE) {
-    document.querySelectorAll("[data-store]").forEach(a => {
-      a.href = STORE_URL;
-      a.removeAttribute("aria-disabled");
-      a.removeAttribute("role");
-    });
-    document.querySelectorAll("[data-store-kicker]").forEach(s => (s.textContent = "Download on the"));
-    document.querySelectorAll("[data-store-label]").forEach(s => (s.textContent = "Download"));
-  }
 
   const root = document.documentElement;
   const themeBtns = document.querySelectorAll("[data-theme-set]");
